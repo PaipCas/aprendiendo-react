@@ -1,0 +1,68 @@
+.tw-followCard {
+	display: flex;
+	align-items: center;
+	color: #fff;
+	font-size: 0.8rem;
+	justify-content: space-between;
+
+	header {
+		display: flex;
+		align-items: center;
+		gap: 4px;
+
+		div {
+			display: flex;
+			flex-direction: column;
+		}
+
+		span {
+			opacity: 0.6;
+		}
+	}
+
+	img {
+		width: 48px;
+		height: 48px;
+		border-radius: 1000px;
+	}
+
+	button {
+		cursor: pointer;
+		margin-left: 16px;
+		border: 1px solid #000;
+		border-radius: 999px;
+		padding: 6px 16px;
+		font-weight: bold;
+		transition: 0.3s ease;
+
+		.stopFollow {
+			display: none;
+		}
+
+		&.isFollowing {
+			border: 1px solid #bbb;
+			background: transparent;
+			color: white;
+			width: 130px;
+
+			&:hover {
+				opacity: 1;
+				background: rgb(from red r g b / 0.178);
+				border: 1px solid red;
+				color: red;
+
+				.text {
+					display: none;
+				}
+
+				.stopFollow {
+					display: block;
+				}
+			}
+		}
+
+		&:hover {
+			opacity: 0.8;
+		}
+	}
+}
